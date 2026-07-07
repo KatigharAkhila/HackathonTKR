@@ -1,7 +1,7 @@
 import google.generativeai as genai
 
 # ---------------- DIRECT API KEY SETUP ----------------
-API_KEY = "AIzaSyD_4K6cl0JfgVpBtnT2zimHUKPKuIdWxnY"  # Replace with your Gemini API key
+API_KEY = ""  # Replace with your Gemini API key
 genai.configure(api_key=API_KEY)
 
 # Use Gemini model
